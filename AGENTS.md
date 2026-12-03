@@ -1,5 +1,10 @@
 # VibeCode Workspace
 
+## Ponytail
+
+Apply [Ponytail](.agents/skills/ponytail/SKILL.md) in `full` mode by default on coding tasks. Prefer the smallest complete change and reuse existing code without cutting tests, readability, accessibility, or security. Respect explicit mode changes from the user and the project rules in this file.
+
+
 macOS launcher that opens multiple repositories in one VS Code workspace with
 per-project terminals and auto-opened URL tabs.
 
